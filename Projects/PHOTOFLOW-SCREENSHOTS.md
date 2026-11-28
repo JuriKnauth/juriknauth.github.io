@@ -20,7 +20,15 @@ python D:\Webpage\juriknauth.github.io\scripts\convert-photoflow-assets.py
 
 ## Hub card (`Projects.html`)
 
-Use **`Images/prePhotoFlowCover.webp`** + **`.jpg`** — hero still from the theater (not the app icon). Crop ~16:9, readable at card size.
+Use **`Images/prePhotoFlowCover.webp`** + **`.jpg`** — full **app icon** (`PhotoFlowAppIcon.png`): trim outer black only, scale to fit **640×360** 16:9.
+
+## Detail page hero
+
+**`Images/PhotoFlowCover.*`** — same treatment at **1280×720**. Regenerate with `scripts/resize-photoflow-hd.py`.
+
+## Carousel (`Projects/PhotoFlow/Carousel/`)
+
+Two slides (Theater, Search). Lightbox uses **`PhotoFlowTheater`** / **`PhotoFlowSearch`** at **1920×1080**; thumbnails on the page use **`prePhotoFlow*`** at **1280×720**. Wire like `AShotInTheDark` (`<a class="article" href="…/Carousel/N.html">`).
 
 ## Capture tips
 
